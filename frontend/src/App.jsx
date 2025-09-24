@@ -14,6 +14,7 @@ import SellerKYC from './pages/SellerKYC'
 import SellerDashboard from './pages/SellerDashboard'
 import ProductDetail from './pages/ProductDetail'
 import LandingPage from './pages/LandingPage'
+import LoanEvaluation from './pages/LoanEvaluation'
 
 function App() {
   return (
@@ -36,6 +37,7 @@ function App() {
             <Route path="/seller/dashboard" element={<SellerDashboard />} />
             <Route path="/product/:id" element={<ProductDetail />} />
             <Route path="/home" element={<HomePage />} />
+            <Route path="/loaneval" element={<LoanEvaluation />} />
           </Routes>
         </div>
         <Toaster position="top-right" />
